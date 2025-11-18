@@ -8,9 +8,12 @@ import {
   TextInput,
 } from "@mantine/core";
 import { IconSun, IconMoon, IconPlus, IconSearch } from "@tabler/icons-react";
-import { useMediaQuery } from "@mantine/hooks";
+import { useDisclosure, useMediaQuery } from "@mantine/hooks";
+import OwnModal from "../components/modals/modal";
+import { CreateCocktail } from "../components/cocktail/cocktail-create";
 
 export default function Header() {
+  const [opened, { open, close }] = useDisclosure(false);
   const { colorScheme, toggleColorScheme } = useMantineColorScheme();
   const isDark = colorScheme === "dark";
   const isMobile = useMediaQuery("(max-width: 768px)");
@@ -39,7 +42,12 @@ export default function Header() {
           size="sm"
           rightSection={<IconSearch size={14} />}
         />
-        <Button variant="light" size="sm" leftSection={<IconPlus size={16} />}>
+        <Button
+          variant="light"
+          size="sm"
+          leftSection={<IconPlus size={16} />}
+          onClick={open}
+        >
           Nuevo coctél
         </Button>
         <ActionIcon
@@ -51,6 +59,12 @@ export default function Header() {
           {isDark ? <IconSun size={16} /> : <IconMoon size={16} />}
         </ActionIcon>
       </Group>
+      <OwnModal
+        title="Nuevo coctél"
+        opened={opened}
+        onClose={close}
+        children={<CreateCocktail />}
+      />
     </Group>
   );
 }
