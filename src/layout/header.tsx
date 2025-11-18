@@ -41,8 +41,7 @@ export default function Header() {
         >
           {isDark ? <IconSun size={16} /> : <IconMoon size={16} />}
         </ActionIcon>
-        <Button variant="light" size="sm">
-          <IconPlus size={16} />
+        <Button variant="light" size="sm" leftSection={<IconPlus size={16} />}>
           Nuevo coctél
         </Button>
       </Group>
