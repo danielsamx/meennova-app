@@ -5,8 +5,9 @@ import {
   Image,
   useMantineColorScheme,
   Button,
+  TextInput,
 } from "@mantine/core";
-import { IconSun, IconMoon, IconPlus } from "@tabler/icons-react";
+import { IconSun, IconMoon, IconPlus, IconSearch } from "@tabler/icons-react";
 import { useMediaQuery } from "@mantine/hooks";
 
 export default function Header() {
@@ -33,6 +34,14 @@ export default function Header() {
       </Group>
 
       <Group gap="xs" align="center">
+        <TextInput
+          placeholder="Buscar..."
+          size="sm"
+          rightSection={<IconSearch size={14} />}
+        />
+        <Button variant="light" size="sm" leftSection={<IconPlus size={16} />}>
+          Nuevo coctél
+        </Button>
         <ActionIcon
           onClick={toggleColorScheme}
           variant="light"
@@ -41,9 +50,6 @@ export default function Header() {
         >
           {isDark ? <IconSun size={16} /> : <IconMoon size={16} />}
         </ActionIcon>
-        <Button variant="light" size="sm" leftSection={<IconPlus size={16} />}>
-          Nuevo coctél
-        </Button>
       </Group>
     </Group>
   );

@@ -6,7 +6,7 @@ export const cocktails: cocktailType[] = [
   {
     id: 1,
     title: "Sunset Breeze",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUmr5Yhz2j2PsoImQukTn3DB36LPi7QOwONg&s",
+    img: "https://static.vecteezy.com/system/resources/previews/057/446/168/non_2x/refreshing-bay-breeze-cocktail-with-citrus-and-mint-on-a-bright-transparent-background-bay-breeze-cocktail-isolated-on-transparent-background-free-png.png",
     description:
       "Una mezcla refrescante de jugo de naranja, vodka y un toque de granadina.",
     price: "8.50",
@@ -23,7 +23,7 @@ export const cocktails: cocktailType[] = [
   {
     id: 3,
     title: "Night Velvet",
-    img: "https://cdn0.uncomo.com/es/posts/7/5/6/tequila_sunrise_42657_1_600.jpg",
+    img: "https://images.cocktailflow.com/v1/cocktail/w_300,h_540/cocktail_blackand_tan-1.png",
     description:
       "Un trago oscuro y elegante con whisky, café frío y crema ligera.",
     price: "11.00",
@@ -32,7 +32,7 @@ export const cocktails: cocktailType[] = [
   {
     id: 4,
     title: "Blue Horizon",
-    img: "https://cdn0.uncomo.com/es/posts/7/5/6/tequila_sunrise_42657_1_600.jpg",
+    img: "https://divasbeverages.com.au/wp-content/uploads/elementor/thumbs/blue_horizon-r87arv40s5ntizap2t45sk0h2eylg9hlypqrb9e70g.webp",
     description: "Coctel azul brillante con curaçao, limón y ginebra.",
     price: "10.50",
     tag: ["cítrico", "colorido", "exótico"],
@@ -48,7 +48,7 @@ export const cocktails: cocktailType[] = [
   {
     id: 6,
     title: "Berry Storm",
-    img: "https://cdn0.uncomo.com/es/posts/7/5/6/tequila_sunrise_42657_1_600.jpg",
+    img: "https://gardenandgun.com/wp-content/uploads/2021/07/cocktails-dark-n-stormy-mobile.png",
     description: "Explosión de frutos rojos con vodka y un toque de limón.",
     price: "9.75",
     tag: ["frutal", "intenso", "rojo"],
