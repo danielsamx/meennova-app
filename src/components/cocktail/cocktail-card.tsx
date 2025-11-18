@@ -1,4 +1,5 @@
 import { Badge, Button, Card, Group, Image, Text } from "@mantine/core";
+import { IconInfoCircle, IconHeart } from "@tabler/icons-react";
 
 export interface Props {
   id: number;
@@ -27,7 +28,17 @@ export default function CockTailCard({
         <Badge color="pink">${price}</Badge>
       </Group>
 
-      <Text size="sm" c="dimmed">
+      <Text
+        size="sm"
+        c="dimmed"
+        style={{
+          overflow: "hidden",
+          textOverflow: "ellipsis",
+          display: "-webkit-box",
+          WebkitLineClamp: 1,
+          WebkitBoxOrient: "vertical",
+        }}
+      >
         {description}
       </Text>
 
@@ -39,12 +50,26 @@ export default function CockTailCard({
         ))}
       </Group>
 
-      <Group>
-        <Button color="blue" mt="md" radius="md">
+      <Group mt="md" grow>
+        <Button
+          variant="light"
+          fullWidth
+          color="blue"
+          radius="md"
+          leftSection={<IconInfoCircle size={18} />}
+          style={{ flex: 1 }}
+        >
           Ver más
         </Button>
-        <Button color="blue" mt="md" radius="md">
-          Actualizar
+
+        <Button
+          variant="light"
+          fullWidth
+          color="green"
+          radius="md"
+          style={{ flex: 1 }}
+        >
+          <IconHeart size={18} />
         </Button>
       </Group>
     </Card>
